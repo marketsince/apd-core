@@ -1,0 +1,31 @@
+---
+title: US Treasury Securities Outstanding at Year-End, 1953-2001 (MSPD)
+homepage: https://github.com/marketsince/open-datasets/tree/main/treasury-securities-mspd
+category: Finance
+description: 8,319 verified individual marketable US Treasury bills, notes, bonds, and certificates of indebtedness across 49 December year-end Monthly Statements of the Public Debt (1953-2001), including coupon rate, issue date, call date, maturity date, amount issued, retired, and outstanding, checked line-by-line against printed Treasury statement totals.
+version: '1.0'
+keywords: US Treasury, public debt, MSPD, government bonds, Treasury bills, Treasury notes, fixed income, sovereign debt, financial history
+temporal: 1953-2001
+spatial: United States
+access_level: public
+copyrights: CC BY 4.0 (MarketSince / San Pratobornum LLC); underlying US Treasury figures are public domain.
+accrual_periodicity: irregular
+data_quality: true
+data_dictionary: https://marketsince.com/treasury-securities/
+language: en
+license: CC BY 4.0
+publisher:
+  - name: MarketSince (San Pratobornum LLC)
+    web: https://marketsince.com/
+organization:
+  - name: MarketSince (San Pratobornum LLC)
+    web: https://marketsince.com/
+issued_time: '2026.12'
+sources:
+  - name: treasury_securities_mspd_december_1953_2001.csv (GitHub)
+    access_url: https://raw.githubusercontent.com/marketsince/open-datasets/main/treasury-securities-mspd/treasury_securities_mspd_december_1953_2001.csv
+references:
+  - title: Zenodo permanent deposit (DOI 10.5281/zenodo.25438098)
+    reference: https://doi.org/10.5281/zenodo.25438098
+  - title: Interactive security and statement lookup (MarketSince)
+    reference: https://marketsince.com/treasury-securities/
