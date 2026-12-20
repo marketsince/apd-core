@@ -1,0 +1,31 @@
+---
+title: MarketSince US Affordability Index (1950-2025)
+homepage: https://github.com/marketsince/open-datasets/tree/main/affordability-index
+category: Economics
+description: Annual index (1950-2025) measuring the share of one full-time US factory worker's gross pay needed for a family's seven core household costs — new-home mortgage, fixed grocery basket, home energy, healthcare, transportation, clothing, and federal taxes after credits — reported in both dollars and hours of factory work. Built from primary BLS, Census, FHA, FHFA, Freddie Mac, EIA, BEA, and IRS records.
+version: '2025.1'
+keywords: affordability, cost of living, housing affordability, wages, groceries, healthcare costs, household finance, United States, historical economics
+temporal: 1950-2025
+spatial: United States
+access_level: public
+copyrights: CC BY 4.0 (MarketSince / San Pratobornum LLC); underlying US government statistics are public domain.
+accrual_periodicity: annual
+data_quality: true
+data_dictionary: https://marketsince.com/affordability-index/
+language: en
+license: CC BY 4.0
+publisher:
+  - name: MarketSince (San Pratobornum LLC)
+    web: https://marketsince.com/
+organization:
+  - name: MarketSince (San Pratobornum LLC)
+    web: https://marketsince.com/
+issued_time: '2026.12'
+sources:
+  - name: affordability_index_1950_2025.csv (GitHub)
+    access_url: https://raw.githubusercontent.com/marketsince/open-datasets/main/affordability-index/affordability_index_1950_2025.csv
+references:
+  - title: Zenodo permanent deposit (DOI 10.5281/zenodo.25436451)
+    reference: https://doi.org/10.5281/zenodo.25436451
+  - title: Interactive charts, tables and methodology (MarketSince)
+    reference: https://marketsince.com/affordability-index/
