@@ -1,0 +1,31 @@
+---
+title: US Credit Card Interest Rates & Top-15 Issuer Summary (1972-2026)
+homepage: https://github.com/marketsince/open-datasets/tree/main/credit-card-rates-and-issuers
+category: Finance
+description: 101 verified series (14,090 observations, 1972-2026) combining Federal Reserve G.19 nationwide credit card APRs, revolving credit balances, delinquency and charge-off rates with FFIEC Call Report card loans, implied yields, net charge-offs, and 30+ day delinquencies for the 15 largest US credit card bank charters and 5 former merged leaders.
+version: '2026.1'
+keywords: credit card rates, APR, consumer credit, FFIEC call reports, banking, charge-offs, delinquency, Federal Reserve G.19, household debt
+temporal: 1972-2026
+spatial: United States
+access_level: public
+copyrights: CC BY 4.0 (MarketSince / San Pratobornum LLC); underlying Federal Reserve and FFIEC data are public domain.
+accrual_periodicity: quarterly
+data_quality: true
+data_dictionary: https://marketsince.com/credit-card-rates/
+language: en
+license: CC BY 4.0
+publisher:
+  - name: MarketSince (San Pratobornum LLC)
+    web: https://marketsince.com/
+organization:
+  - name: MarketSince (San Pratobornum LLC)
+    web: https://marketsince.com/
+issued_time: '2026.12'
+sources:
+  - name: credit_card_rates_and_issuers_1972_2026.csv (GitHub)
+    access_url: https://raw.githubusercontent.com/marketsince/open-datasets/main/credit-card-rates-and-issuers/credit_card_rates_and_issuers_1972_2026.csv
+references:
+  - title: Zenodo permanent deposit (DOI 10.5281/zenodo.25454755)
+    reference: https://doi.org/10.5281/zenodo.25454755
+  - title: Interactive credit card rates and issuer tables (MarketSince)
+    reference: https://marketsince.com/credit-card-rates/
