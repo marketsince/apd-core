@@ -1,0 +1,31 @@
+---
+title: US Historical Everyday Prices & Purchasing Power (1890-2026)
+homepage: https://github.com/marketsince/open-datasets/tree/main/us-everyday-prices
+category: Economics
+description: 137-year annual US retail price panel (1890-2026, 1,666 verified observations) covering 12 everyday items — bread, eggs, milk, gasoline, first-class postage stamps, federal minimum wage, factory wages, median new home prices, 30-year mortgage rates, and gold — paired with BLS CPI-U purchasing power and full per-series source provenance.
+version: '2026.1'
+keywords: retail prices, historical prices, inflation, CPI-U, purchasing power, food prices, gasoline, wages, home prices, United States
+temporal: 1890-2026
+spatial: United States
+access_level: public
+copyrights: CC BY 4.0 (MarketSince / San Pratobornum LLC); underlying US government statistics are public domain.
+accrual_periodicity: annual
+data_quality: true
+data_dictionary: https://marketsince.com/prices/
+language: en
+license: CC BY 4.0
+publisher:
+  - name: MarketSince (San Pratobornum LLC)
+    web: https://marketsince.com/
+organization:
+  - name: MarketSince (San Pratobornum LLC)
+    web: https://marketsince.com/
+issued_time: '2026.12'
+sources:
+  - name: us_everyday_prices_1890_2026.csv (GitHub)
+    access_url: https://raw.githubusercontent.com/marketsince/open-datasets/main/us-everyday-prices/us_everyday_prices_1890_2026.csv
+references:
+  - title: Zenodo permanent deposit (DOI 10.5281/zenodo.25438090)
+    reference: https://doi.org/10.5281/zenodo.25438090
+  - title: Interactive year-by-year price tables (MarketSince)
+    reference: https://marketsince.com/prices/
